@@ -75,8 +75,6 @@ The model was trained using the **Teacher Forcing** approach, where the ground t
 
 - Python
 - PyTorch
-- SentencePiece
-
 ---
 
 ## Learning Outcomes
@@ -92,11 +90,4 @@ Through this project, I gained practical experience with:
 - Tokenization using SentencePiece
 - Language Model Training
 - PyTorch Model Development
-
----
-
-## Academic Purpose
-
-This project was developed as part of an academic course to understand the mathematical and implementation details of Transformer-based language models. The focus was on learning the architecture and training process rather than building a production-ready model.
-
 ---
