@@ -45,7 +45,6 @@ The training dataset was created from an **Odia language corpus**.
 ### Dataset Statistics
 
 - Language: **Odia**
-- Vocabulary Size: **~24,000 unique tokens**
 - Tokenizer: **SentencePiece**
 - Task: **Next Token Prediction**
 
@@ -93,16 +92,6 @@ Through this project, I gained practical experience with:
 - Tokenization using SentencePiece
 - Language Model Training
 - PyTorch Model Development
-
----
-
-## 📌 Future Improvements
-
-- Train on a larger Odia corpus
-- Experiment with different model sizes
-- Implement learning rate scheduling
-- Add inference and text generation pipeline
-- Compare performance with encoder-decoder architectures
 
 ---
 
