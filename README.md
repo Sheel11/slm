@@ -1,10 +1,10 @@
-# 🧠 Small language model
+# Small language model
 
 An educational implementation of a **decoder-only Transformer Language Model** built from scratch using **PyTorch**. This project was developed as part of an academic course to gain an in-depth understanding of the Transformer architecture, language modeling, and sequence generation.
 
 ---
 
-## 📖 Overview
+## Overview
 
 The primary objective of this project was to understand the internal working of Transformer-based language models by implementing the architecture from scratch rather than relying on high-level libraries.
 
@@ -12,7 +12,7 @@ The model was trained on an **Odia language corpus** using the **teacher forcing
 
 ---
 
-## 🚀 Features
+## Features
 
 - Decoder-only Transformer architecture
 - Built entirely using PyTorch
@@ -24,7 +24,7 @@ The model was trained on an **Odia language corpus** using the **teacher forcing
 
 ---
 
-## 🏗️ Model Architecture
+## Model Architecture
 
 The model follows a **decoder-only Transformer** architecture consisting of:
 
@@ -38,7 +38,7 @@ The model follows a **decoder-only Transformer** architecture consisting of:
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 The training dataset was created from an **Odia language corpus**.
 
@@ -50,7 +50,7 @@ The training dataset was created from an **Odia language corpus**.
 
 ---
 
-## 🏋️ Training
+## Training
 
 The model was trained using the **Teacher Forcing** approach, where the ground truth token from the previous time step is provided as input during training to improve convergence and learning.
 
@@ -63,7 +63,7 @@ The model was trained using the **Teacher Forcing** approach, where the ground t
 
 ---
 
-## 📊 Results
+## Results
 
 | Metric | Value |
 |---------|------:|
@@ -71,7 +71,7 @@ The model was trained using the **Teacher Forcing** approach, where the ground t
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python
 - PyTorch
@@ -79,7 +79,7 @@ The model was trained using the **Teacher Forcing** approach, where the ground t
 
 ---
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
 Through this project, I gained practical experience with:
 
@@ -95,7 +95,7 @@ Through this project, I gained practical experience with:
 
 ---
 
-## 📚 Academic Purpose
+## Academic Purpose
 
 This project was developed as part of an academic course to understand the mathematical and implementation details of Transformer-based language models. The focus was on learning the architecture and training process rather than building a production-ready model.
 
